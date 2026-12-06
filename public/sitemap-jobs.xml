@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/upsc/upsc-nda-na-i-recruitment-2027/</loc>
+    <lastmod>2026-12-06T06:27:16Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/rj/rpsc-ras-recruitment-2026/</loc>
     <lastmod>2026-12-03T04:36:31Z</lastmod>
     <changefreq>daily</changefreq>
