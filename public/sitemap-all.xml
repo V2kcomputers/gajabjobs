@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-06T07:24:44Z</lastmod>
+    <lastmod>2026-12-06T12:05:42Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/jobs/up-police-si-recruitment-2026-27/</loc>
+    <lastmod>2026-12-06T17:34:45+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>http://localhost:1313/upsc/upsc-cds-i-2027/</loc>
