@@ -8,6 +8,18 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/rj/rpsc-ras-recruitment-2026/</loc>
+    <lastmod>2026-12-07T05:19:26Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/rajasthan/rssb-cet-12th-level-2026/</loc>
+    <lastmod>2026-12-07T05:19:26Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/jobs/up-police-si-recruitment-2026-27/</loc>
     <lastmod>2026-12-06T12:04:45Z</lastmod>
     <changefreq>daily</changefreq>
@@ -22,12 +34,6 @@
   <url>
     <loc>http://localhost:1313/upsc/upsc-nda-na-i-recruitment-2027/</loc>
     <lastmod>2026-12-06T06:27:16Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/rj/rpsc-ras-recruitment-2026/</loc>
-    <lastmod>2026-12-03T04:36:31Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
@@ -160,12 +166,6 @@
   <url>
     <loc>http://localhost:1313/up/upessc-up-tgt-2026/</loc>
     <lastmod>2026-11-23T04:17:46Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/rajasthan/rssb-cet-12th-level-2026/</loc>
-    <lastmod>2026-11-23T04:15:08Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
