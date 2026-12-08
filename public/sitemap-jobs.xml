@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/bank/sbi-sco-rajbhasha-adhikari-2026/</loc>
+    <lastmod>2026-12-08T09:50:10Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/railway/rrb-paramedical-2026/</loc>
     <lastmod>2026-12-08T08:59:51Z</lastmod>
     <changefreq>daily</changefreq>
