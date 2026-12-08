@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/railway/rrb-paramedical-2026/</loc>
+    <lastmod>2026-12-08T08:59:51Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/rj/rpsc-ras-recruitment-2026/</loc>
     <lastmod>2026-12-07T05:19:26Z</lastmod>
     <changefreq>daily</changefreq>
@@ -244,12 +250,6 @@
   <url>
     <loc>http://localhost:1313/2026/isro-ursc-technician-driver-2026/</loc>
     <lastmod>2026-11-14T12:28:21Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/railway/rrb-paramedical-2026/</loc>
-    <lastmod>2026-11-14T12:24:17Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
