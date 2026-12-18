@@ -8,6 +8,36 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/railway/rrb-station-master-2026/</loc>
+    <lastmod>2026-12-18T07:51:55Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/railway/rrb-isolated-categories-2026/</loc>
+    <lastmod>2026-12-18T07:47:55Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/2026/isro-ursc-technician-driver-2026/</loc>
+    <lastmod>2026-12-18T07:46:01Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/up/upsssc-leo-recruitment-2026/</loc>
+    <lastmod>2026-12-18T07:45:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/up/upsssc-veterinary-pharmacist-2026/</loc>
+    <lastmod>2026-12-18T07:44:13Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/up/up-police-si-confidential-asi-clerk-2026/</loc>
     <lastmod>2026-12-17T10:09:37Z</lastmod>
     <changefreq>daily</changefreq>
@@ -128,12 +158,6 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/railway/rrb-station-master-2026/</loc>
-    <lastmod>2026-11-28T09:21:23Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/up/uppsc-pre-2026/</loc>
     <lastmod>2026-11-28T09:19:48Z</lastmod>
     <changefreq>daily</changefreq>
@@ -184,18 +208,6 @@
   <url>
     <loc>http://localhost:1313/up/upessc-assistant-professor-2026/</loc>
     <lastmod>2026-11-24T05:05:42Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/up/upsssc-veterinary-pharmacist-2026/</loc>
-    <lastmod>2026-11-23T04:22:12Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/up/upsssc-leo-recruitment-2026/</loc>
-    <lastmod>2026-11-23T04:20:11Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
@@ -278,12 +290,6 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/2026/isro-ursc-technician-driver-2026/</loc>
-    <lastmod>2026-11-14T12:28:21Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/force/air-force-afcat-01-2027/</loc>
     <lastmod>2026-11-13T10:02:35Z</lastmod>
     <changefreq>daily</changefreq>
@@ -340,12 +346,6 @@
   <url>
     <loc>http://localhost:1313/ssc/ssc-cgl-recruitment-2026/</loc>
     <lastmod>2026-11-06T06:36:46Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/railway/rrb-isolated-categories-2026/</loc>
-    <lastmod>2026-11-06T06:30:11Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
