@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/bihar/bpsc-agriculture-assistant-director-2026/</loc>
+    <lastmod>2026-12-22T10:25:53Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/bihar/bpsc-associate-professor-2026/</loc>
     <lastmod>2026-12-22T08:00:34Z</lastmod>
     <changefreq>daily</changefreq>
