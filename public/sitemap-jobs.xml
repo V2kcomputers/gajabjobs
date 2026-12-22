@@ -8,6 +8,18 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/up/upessc-up-tgt-2026/</loc>
+    <lastmod>2026-12-22T06:26:18Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/jobs/sidbi-assistant-manager-2026/</loc>
+    <lastmod>2026-12-22T06:25:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/force/indian-navy-10-2-b-tech-entry-july-2027/</loc>
     <lastmod>2026-12-18T10:21:56Z</lastmod>
     <changefreq>daily</changefreq>
@@ -200,12 +212,6 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/jobs/sidbi-assistant-manager-2026/</loc>
-    <lastmod>2026-11-24T06:39:58Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/jobs/mpesb-asi-subedar-steno-2026/</loc>
     <lastmod>2026-11-24T05:09:06Z</lastmod>
     <changefreq>daily</changefreq>
@@ -220,12 +226,6 @@
   <url>
     <loc>http://localhost:1313/jobs/upsssc-computer-cadre-2026/</loc>
     <lastmod>2026-11-23T04:18:54Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/up/upessc-up-tgt-2026/</loc>
-    <lastmod>2026-11-23T04:17:46Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
