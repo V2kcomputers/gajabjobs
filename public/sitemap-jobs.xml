@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/2026/lic-hfl-junior-assistant-2027/</loc>
+    <lastmod>2026-12-28T05:58:50Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/railway/rrb-ntpc-inter-level-2026/</loc>
     <lastmod>2026-12-28T05:00:11Z</lastmod>
     <changefreq>daily</changefreq>
