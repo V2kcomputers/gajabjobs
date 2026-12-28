@@ -2,9 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-26T09:38:05Z</lastmod>
+    <lastmod>2026-12-28T05:00:44Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/railway/rrb-ntpc-inter-level-2026/</loc>
+    <lastmod>2026-12-28T10:30:11+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/up/upsssc-10-2-inter-level-2026/</loc>
+    <lastmod>2026-12-28T10:28:56+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/eligibility/nta-ugc-net-december-2026/</loc>
+    <lastmod>2026-12-28T10:24:00+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>http://localhost:1313/railway/rrc-wr-mumbai-apprentice-2027/</loc>
@@ -133,12 +151,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/railway/rrb-ntpc-inter-level-2026/</loc>
-    <lastmod>2026-12-10T15:55:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/uk/uksssc-si-other-posts-2026/</loc>
     <lastmod>2026-12-10T15:55:35+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -147,12 +159,6 @@
   <url>
     <loc>http://localhost:1313/bank/sbi-sco-rajbhasha-adhikari-2026/</loc>
     <lastmod>2026-12-08T15:20:10+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/eligibility/nta-ugc-net-december-2026/</loc>
-    <lastmod>2026-12-08T14:34:24+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -615,12 +621,6 @@
   <url>
     <loc>http://localhost:1313/2026/bhel-artisan-2026/</loc>
     <lastmod>2026-10-21T19:32:44+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/up/upsssc-10-2-inter-level-2026/</loc>
-    <lastmod>2026-10-19T11:51:06+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
