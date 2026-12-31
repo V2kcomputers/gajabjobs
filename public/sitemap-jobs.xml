@@ -8,6 +8,12 @@
     <priority>0.20</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/mp/mppgcl-no-5057-recruitment-2027/</loc>
+    <lastmod>2026-12-31T07:25:22Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/mp/mp-anganwadi-bharti-2027/</loc>
     <lastmod>2026-12-31T04:18:25Z</lastmod>
     <changefreq>daily</changefreq>
