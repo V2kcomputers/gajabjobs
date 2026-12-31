@@ -2,13 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-30T04:26:38Z</lastmod>
+    <lastmod>2026-12-31T04:21:43Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/nta/nta-jeemain-session-1-2027/</loc>
+    <lastmod>2026-12-31T09:51:02+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
+    <lastmod>2026-12-31T09:49:57+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/mp/mp-anganwadi-bharti-2027/</loc>
-    <lastmod>2026-12-30T09:37:43+05:30</lastmod>
+    <lastmod>2026-12-31T09:48:25+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/mp/mppsc-sse-recruitment-2027/</loc>
+    <lastmod>2026-12-31T09:48:25+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -75,12 +93,6 @@
   <url>
     <loc>http://localhost:1313/2026/uiic-assistant-recruitment-2026/</loc>
     <lastmod>2026-12-25T17:48:34+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/mp/mppsc-sse-recruitment-2027/</loc>
-    <lastmod>2026-12-25T16:35:19+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -535,12 +547,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
-    <lastmod>2026-11-03T15:33:33+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>http://localhost:1313/up/upsssc-combined-je-mechanical-2026/</loc>
     <lastmod>2026-11-03T15:32:52+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -555,12 +561,6 @@
   <url>
     <loc>http://localhost:1313/2026/rites-assistant-manager-2026/</loc>
     <lastmod>2026-11-01T11:24:27+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/nta/nta-jeemain-session-1-2027/</loc>
-    <lastmod>2026-10-31T19:00:22+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
